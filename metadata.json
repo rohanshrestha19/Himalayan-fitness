@@ -1,0 +1,8 @@
+{
+  "name": "Himalayan Fitness",
+  "description": "A premium, responsive gym website for Himalayan Fitness Hub in Nepal, featuring a multi-page structure, fitness programs, trainer profiles, and an AI-powered fitness assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

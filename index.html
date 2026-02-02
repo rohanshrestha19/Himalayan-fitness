@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Himalayan Fitness Hub - Train Strong. Live Healthy.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#0f172a',
+              secondary: '#1e293b',
+              accent: '#a3e635', // Lime-400
+              brandBlue: '#3b82f6',
+              brandGreen: '#22c55e',
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              oswald: ['Oswald', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #0f172a;
+        color: #f8fafc;
+        overflow-x: hidden;
+      }
+      .glass-card {
+        background: rgba(30, 41, 59, 0.7);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      .gradient-text {
+        background: linear-gradient(to right, #a3e635, #22c55e);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      /* PDF Export & Print Styles */
+      @media print {
+        body {
+          background-color: white !important;
+          color: black !important;
+          margin: 0;
+          padding: 20px;
+        }
+        nav, footer, .no-print, button, .WhatsAppButton, #ai-coach-bubble {
+          display: none !important;
+        }
+        .print-only {
+          display: block !important;
+        }
+        .bg-slate-900, .bg-slate-950, .bg-slate-900\/50, .bg-slate-900\/40 {
+          background-color: #f8fafc !important;
+          border: 1px solid #e2e8f0 !important;
+          box-shadow: none !important;
+          color: black !important;
+        }
+        .text-white {
+          color: #0f172a !important;
+        }
+        .text-gray-400, .text-gray-500, .text-gray-600 {
+          color: #64748b !important;
+        }
+        .text-accent {
+          color: #65a30d !important; /* Darker green for readability */
+        }
+        .text-brandBlue {
+          color: #2563eb !important;
+        }
+        .bg-brandBlue {
+          background-color: #3b82f6 !important;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+        .bg-accent {
+          background-color: #a3e635 !important;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+        .bg-slate-950 {
+           background-color: #f1f5f9 !important;
+        }
+        /* Ensure charts display */
+        [style*="height"] {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+        .rounded-\[3rem\] {
+          border-radius: 1.5rem !important;
+        }
+      }
+      .print-only {
+        display: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
